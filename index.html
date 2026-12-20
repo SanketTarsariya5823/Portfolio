@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src https://formspree.io; manifest-src 'none'; media-src 'none'; object-src 'none'; frame-src 'none'; worker-src 'none'; base-uri 'none'; form-action 'none'" />
+  <meta name="referrer" content="no-referrer" />
+  <meta name="color-scheme" content="dark" />
+  <meta name="theme-color" content="#070b10" />
+  <meta name="description" content="Sanket Tarsariya: MSc Cyber Security graduate focused on SOC operations, SIEM monitoring (Wazuh, Sysmon), alert triage and defensive security. Based in Germany, open to entry-level SOC analyst roles." />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="Sanket Tarsariya | SOC Analyst Portfolio" />
+  <meta property="og:description" content="Cyber Security MSc graduate building hands-on SOC skills with Wazuh, Sysmon and MITRE ATT&amp;CK." />
+  <meta property="og:type" content="website" />
+  <title>Sanket Tarsariya | SOC Analyst Portfolio</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- TOP BAR -->
+  <header class="topbar" role="banner">
+    <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="sidebar"><span></span><span></span><span></span></button>
+    <a class="brand" href="#overview" aria-label="Sanket Tarsariya, back to overview">
+      <span class="brand-mark" aria-hidden="true">ST</span>
+      <span class="brand-text"><b>SANKET.TARSARIYA</b><i>SOC // ANALYST PORTFOLIO</i></span>
+    </a>
+    <div class="status-row" aria-label="Analyst status">
+      <span class="chip chip-green"><i class="dot"></i>OPEN TO WORK</span>
+      <span class="chip chip-dim hide-sm">LOC&nbsp;DE</span>
+      <span class="chip chip-dim mono-time" title="Coordinated Universal Time">UTC&nbsp;<time id="clockUtc">--:--:--</time></span>
+    </div>
+  </header>
+
+  <div class="shell">
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar" aria-label="Site navigation">
+      <nav class="side-nav" id="nav">
+        <p class="side-label">CONSOLE</p>
+        <a href="#overview" data-nav><span class="ico">◉</span>Overview</a>
+        <a href="#profile" data-nav><span class="ico">☰</span>Analyst profile</a>
+        <a href="#skills" data-nav><span class="ico">▤</span>Toolkit</a>
+        <a href="#workflow" data-nav><span class="ico">⚑</span>Alert triage</a>
+        <a href="#lab" data-nav><span class="ico">⌬</span>Home lab</a>
+        <a href="#cases" data-nav><span class="ico">▣</span>Case files</a>
+        <a href="#timeline" data-nav><span class="ico">⏱</span>Timeline</a>
+        <a href="#security" data-nav><span class="ico">⛨</span>Site security</a>
+        <a href="#contact" data-nav><span class="ico">✉</span>Contact</a>
+      </nav>
+      <div class="side-card">
+        <p class="side-label">ANALYST</p>
+        <p class="side-name">Sanket Tarsariya</p>
+        <p class="side-sub">MSc Cyber Security<br>Germany</p>
+        <a class="mini-btn" href="https://www.linkedin.com/in/sanket-tarsariya-049530320/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+      </div>
+    </aside>
+
+    <main id="main" tabindex="-1">
+
+      <!-- OVERVIEW -->
+      <section class="sec hero" id="overview" aria-labelledby="h-overview">
+        <div class="case-strip reveal" role="group" aria-label="Case header">
+          <div><span>CASE ID</span><b>ST-PORTFOLIO</b></div>
+          <div><span>ROLE TARGET</span><b>SOC Analyst (entry-level)</b></div>
+          <div><span>LOCATION</span><b>Germany</b></div>
+          <div><span>STATUS</span><b class="ok">Available</b></div>
+        </div>
+
+        <div class="hero-grid">
+          <div class="hero-copy reveal">
+            <p class="eyebrow"><i class="dot"></i> DEFENSIVE SECURITY · SIEM · THREAT DETECTION</p>
+            <h1 id="h-overview">Sanket<br>Tarsariya<span class="caret" aria-hidden="true"></span></h1>
+            <p class="role">Aspiring SOC Analyst &nbsp;·&nbsp; MSc Cyber Security</p>
+            <p class="lead">A Cyber Security postgraduate building practical skills in security monitoring, alert investigation and defensive security. I enjoy understanding how systems behave, examining security events and turning technical observations into clear findings.</p>
+            <div class="actions">
+              <a class="btn btn-primary" href="#cases">View case files <span aria-hidden="true">↘</span></a>
+              <a class="btn btn-ghost" href="#contact">Contact me <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+
+          <div class="panel term reveal" aria-label="Terminal summary">
+            <div class="panel-h"><span class="dots" aria-hidden="true"><b></b><b></b><b></b></span><span>lab-session: bash</span><span class="muted">READ-ONLY</span></div>
+            <div class="term-body">
+              <p><span class="g">sanket@soc-lab</span>:<span class="c">~</span>$ whoami</p>
+              <p class="out">cybersecurity analyst (in training)</p>
+              <p><span class="g">sanket@soc-lab</span>:<span class="c">~</span>$ cat focus.txt</p>
+              <p class="out">[+] SIEM &amp; log analysis (Wazuh, Splunk)<br>[+] Windows event monitoring (Sysmon)<br>[+] Alert triage &amp; MITRE ATT&amp;CK mapping<br>[+] Network security fundamentals</p>
+              <p><span class="g">sanket@soc-lab</span>:<span class="c">~</span>$ status</p>
+              <p class="out">lab: in progress · open to opportunities</p>
+              <p><span class="g">sanket@soc-lab</span>:<span class="c">~</span>$ <span class="cursor" aria-hidden="true"></span></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="kpis reveal" role="list" aria-label="Key facts">
+          <div class="kpi" role="listitem"><span class="kpi-l">POSTGRADUATE</span><b>MSc</b><span class="kpi-s">Cyber Security · FHM, Germany</span></div>
+          <div class="kpi" role="listitem"><span class="kpi-l">UNDERGRADUATE</span><b>BCA</b><span class="kpi-s">VNSGU, Surat · CGPA 7.20</span></div>
+          <div class="kpi" role="listitem"><span class="kpi-l">INTERNSHIPS</span><b>2 × 6 mo</b><span class="kpi-s">Development &amp; data science</span></div>
+          <div class="kpi" role="listitem"><span class="kpi-l">HOME LAB</span><b>Wazuh</b><span class="kpi-s">+ Sysmon · Windows · Ubuntu</span></div>
+        </div>
+
+        <div class="panel stream reveal" aria-labelledby="stream-t">
+          <div class="panel-h">
+            <span id="stream-t">LIVE EVENT STREAM</span>
+            <span class="badge badge-amber">SIMULATED SAMPLE DATA</span>
+            <button class="mini-btn" id="streamToggle" type="button" aria-pressed="false">Pause</button>
+          </div>
+          <ul class="stream-list" id="streamList" aria-live="off" aria-label="Sample security events, for illustration only">
+            <li class="ev"><time>--:--:--</time><span class="lvl lvl-info">INFO</span><span class="src">wazuh-agent</span><span class="msg">Agent heartbeat received (Windows endpoint)</span></li>
+            <li class="ev"><time>--:--:--</time><span class="lvl lvl-med">MED</span><span class="src">win-security</span><span class="msg">Logon failure, Event ID 4625, repeated attempts</span><span class="tech">T1110</span></li>
+            <li class="ev"><time>--:--:--</time><span class="lvl lvl-low">LOW</span><span class="src">sysmon</span><span class="msg">Process created, Event ID 1: powershell.exe</span><span class="tech">T1059.001</span></li>
+          </ul>
+          <p class="fineprint">These events are generated in your browser to illustrate what an analyst queue looks like. They are not real alerts from a live system.</p>
+        </div>
+      </section>
+
+      <!-- PROFILE -->
+      <section class="sec" id="profile" aria-labelledby="h-profile">
+        <header class="sec-h reveal"><span class="idx">01</span><h2 id="h-profile">Analyst profile</h2><p>Who I am, what I studied and where I'm heading.</p></header>
+        <div class="two reveal">
+          <div class="prose">
+            <p class="big">I have completed a Master's degree in Cyber Security at FHM in Germany, building on a Bachelor of Computer Applications from VNSGU, Surat.</p>
+            <p>My background combines software development and data-focused academic work with a growing, hands-on focus on defensive cybersecurity. I enjoy understanding how systems behave, examining security events and turning technical observations into clear findings.</p>
+            <p>I'm currently strengthening my practical SOC workflow through a home lab using Wazuh, Windows, Sysmon and Ubuntu, with an emphasis on log collection, event analysis and alert investigation.</p>
+            <p>I'm looking for entry-level cybersecurity, SOC analyst or security operations opportunities where I can keep learning from real-world detection and response work.</p>
+          </div>
+          <div class="panel">
+            <div class="panel-h"><span>PROFILE RECORD</span><span class="badge badge-green">VERIFIED BY ME</span></div>
+            <dl class="dl">
+              <div><dt>Name</dt><dd>Sanket Tarsariya</dd></div>
+              <div><dt>Target role</dt><dd>SOC Analyst / Security Operations (entry-level)</dd></div>
+              <div><dt>Location</dt><dd>Germany</dd></div>
+              <div><dt>Postgraduate</dt><dd>MSc Cyber Security, FHM, Germany (completed)</dd></div>
+              <div><dt>Undergraduate</dt><dd>Bachelor of Computer Applications, Veer Narmad South Gujarat University, Surat, India. CGPA 7.20, taught in English</dd></div>
+              <div><dt>Experience</dt><dd>Two six-month internships: application development and data science</dd></div>
+              <div><dt>Recognition</dt><dd>Most Active Student, Spire Infosys internship (June to November 2023)</dd></div>
+              <div><dt>Current practice</dt><dd>Defensive security home lab (Wazuh, Sysmon, Windows, Ubuntu)</dd></div>
+            </dl>
+          </div>
+        </div>
+        <div class="panel reveal">
+          <div class="panel-h"><span>POSTGRADUATE STUDY AREAS</span><span class="muted">MSc CYBER SECURITY</span></div>
+          <div class="chips"><span class="tag">Security architecture</span><span class="tag">Network security</span><span class="tag">Digital forensics</span><span class="tag">Risk management</span></div>
+        </div>
+      </section>
+
+      <!-- SKILLS -->
+      <section class="sec" id="skills" aria-labelledby="h-skills">
+        <header class="sec-h reveal"><span class="idx">02</span><h2 id="h-skills">Technical toolkit</h2><p>Strong fundamentals and honest, demonstrable skills. Each tag shows where I've used it.</p></header>
+        <div class="legend reveal" aria-label="Legend">
+          <span class="tag t-lab">LAB</span> hands-on in my home lab
+          <span class="tag t-acad">ACADEMIC</span> coursework or research
+          <span class="tag t-proj">PROJECT</span> projects &amp; internships
+        </div>
+        <div class="grid4 reveal">
+          <article class="panel card">
+            <h3><span class="ico">⛨</span>Security &amp; SOC</h3>
+            <ul class="skill-list">
+              <li>Wazuh <span class="tag t-lab">LAB</span></li>
+              <li>Sysmon <span class="tag t-lab">LAB</span></li>
+              <li>Windows event logs <span class="tag t-lab">LAB</span></li>
+              <li>MITRE ATT&amp;CK mapping <span class="tag t-lab">LAB</span></li>
+              <li>SIEM fundamentals <span class="tag t-acad">ACADEMIC</span></li>
+              <li>Splunk &amp; SPL queries <span class="tag t-lab">LAB</span></li>
+              <li>Phishing &amp; IOC analysis <span class="tag t-lab">LAB</span></li>
+              <li>VirusTotal · ANY.RUN · MXToolbox <span class="tag t-lab">LAB</span></li>
+              <li>Log analysis &amp; alert triage <span class="tag t-lab">LAB</span></li>
+              <li>Incident response fundamentals <span class="tag t-acad">ACADEMIC</span></li>
+            </ul>
+          </article>
+          <article class="panel card">
+            <h3><span class="ico">⌁</span>Systems &amp; networking</h3>
+            <ul class="skill-list">
+              <li>Ubuntu (Linux) <span class="tag t-lab">LAB</span></li>
+              <li>Windows <span class="tag t-lab">LAB</span></li>
+              <li>VirtualBox lab environments <span class="tag t-lab">LAB</span></li>
+              <li>TCP/IP fundamentals <span class="tag t-acad">ACADEMIC</span></li>
+              <li>Network security <span class="tag t-acad">ACADEMIC</span></li>
+            </ul>
+          </article>
+          <article class="panel card">
+            <h3><span class="ico">&lt;/&gt;</span>Programming</h3>
+            <ul class="skill-list">
+              <li>Python <span class="tag t-acad">ACADEMIC</span> <span class="tag t-proj">PROJECT</span></li>
+              <li>Java <span class="tag t-proj">PROJECT</span></li>
+              <li>Kotlin <span class="tag t-proj">PROJECT</span></li>
+              <li>SQL <span class="tag t-acad">ACADEMIC</span></li>
+            </ul>
+          </article>
+          <article class="panel card">
+            <h3><span class="ico">▦</span>Development &amp; data</h3>
+            <ul class="skill-list">
+              <li>Firebase <span class="tag t-proj">PROJECT</span></li>
+              <li>REST APIs &amp; JSON <span class="tag t-proj">PROJECT</span></li>
+              <li>Machine learning <span class="tag t-acad">ACADEMIC</span></li>
+              <li>Android development <span class="tag t-proj">PROJECT</span></li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <!-- WORKFLOW / TRIAGE -->
+      <section class="sec" id="workflow" aria-labelledby="h-workflow">
+        <header class="sec-h reveal"><span class="idx">03</span><h2 id="h-workflow">How I approach alert triage</h2><p>An illustrative walkthrough of the SOC workflow I'm practising. Select an alert to see the first checks I'd make.</p></header>
+
+        <ol class="pipeline reveal" aria-label="SOC workflow stages">
+          <li><b>01</b>Collect<span>Gather logs from endpoints &amp; network</span></li>
+          <li><b>02</b>Detect<span>Rules &amp; correlation raise alerts</span></li>
+          <li><b>03</b>Triage<span>Severity, scope, true or false positive</span></li>
+          <li><b>04</b>Investigate<span>Pivot through logs, build a timeline</span></li>
+          <li><b>05</b>Respond<span>Contain, remediate or escalate</span></li>
+          <li><b>06</b>Document<span>Clear findings &amp; lessons learned</span></li>
+        </ol>
+
+        <div class="triage reveal">
+          <div class="panel triage-list">
+            <div class="panel-h"><span>ALERT QUEUE</span><span class="badge badge-amber">SAMPLE</span></div>
+            <div id="alertButtons" role="group" aria-label="Sample alerts"></div>
+          </div>
+          <div class="panel triage-detail" id="alertDetail" aria-live="polite">
+            <div class="panel-h"><span>ALERT DETAIL</span><span id="alertSev" class="badge">-</span></div>
+            <div class="detail-body">
+              <h3 id="alertTitle">Select an alert</h3>
+              <p class="meta" id="alertMeta"></p>
+              <p id="alertSummary"></p>
+              <h4>First checks</h4>
+              <ul id="alertChecks" class="checks"></ul>
+              <h4>Typical outcomes</h4>
+              <p id="alertOutcome"></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- LAB -->
+      <section class="sec" id="lab" aria-labelledby="h-lab">
+        <header class="sec-h reveal"><span class="idx">04</span><h2 id="h-lab">SOC analyst home lab</h2><p>A small defensive monitoring environment for practising log collection, event analysis and alert investigation.</p></header>
+        <div class="two reveal">
+          <div class="panel">
+            <div class="panel-h"><span>DATA FLOW OVERVIEW</span><span class="badge badge-green">IN PROGRESS</span></div>
+            <svg class="diagram" viewBox="0 0 560 330" role="img" aria-labelledby="diagT diagD">
+              <title id="diagT">Home lab data flow</title>
+              <desc id="diagD">A Windows endpoint running Sysmon and a Wazuh agent, and an Ubuntu endpoint running a Wazuh agent, both send logs to the Wazuh server, which feeds the analyst dashboard for alert triage and MITRE ATT&amp;CK mapping.</desc>
+              <defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" class="arrow-head"/></marker></defs>
+              <rect class="node" x="20" y="30" width="190" height="86" rx="6"/>
+              <text class="n-t" x="115" y="62" text-anchor="middle">Windows endpoint</text>
+              <text class="n-s" x="115" y="84" text-anchor="middle">Sysmon + Wazuh agent</text>
+              <text class="n-s" x="115" y="102" text-anchor="middle">Windows event logs</text>
+              <rect class="node" x="20" y="214" width="190" height="86" rx="6"/>
+              <text class="n-t" x="115" y="246" text-anchor="middle">Ubuntu endpoint</text>
+              <text class="n-s" x="115" y="268" text-anchor="middle">Wazuh agent</text>
+              <text class="n-s" x="115" y="286" text-anchor="middle">System &amp; auth logs</text>
+              <rect class="node node-main" x="300" y="122" width="240" height="86" rx="6"/>
+              <text class="n-t" x="420" y="154" text-anchor="middle">Wazuh server</text>
+              <text class="n-s" x="420" y="176" text-anchor="middle">Rules · decoders · alerts</text>
+              <text class="n-s" x="420" y="194" text-anchor="middle">Security dashboard</text>
+              <path class="link" d="M210 80 C255 80 255 150 298 150" marker-end="url(#arr)"/>
+              <path class="link" d="M210 257 C255 257 255 180 298 180" marker-end="url(#arr)"/>
+              <text class="n-s lbl" x="258" y="118" text-anchor="middle">logs</text>
+              <text class="n-s lbl" x="258" y="222" text-anchor="middle">logs</text>
+              <rect class="node node-out" x="300" y="250" width="240" height="50" rx="6"/>
+              <text class="n-t" x="420" y="272" text-anchor="middle">Analyst</text>
+              <text class="n-s" x="420" y="290" text-anchor="middle">Triage · investigate · ATT&amp;CK</text>
+              <path class="link" d="M420 208 L420 248" marker-end="url(#arr)"/>
+            </svg>
+            <p class="fineprint">Simplified overview of the lab's data flow.</p>
+          </div>
+          <div>
+            <div class="panel card">
+              <h3>Learning path</h3>
+              <ul class="checks">
+                <li>Log collection from Windows and Ubuntu endpoints</li>
+                <li>Windows event investigation with Sysmon telemetry</li>
+                <li>Alert triage: separating noise from real activity</li>
+                <li>Mapping observed activity to MITRE ATT&amp;CK techniques</li>
+              </ul>
+            </div>
+            <div class="panel card">
+              <h3>Lab stack</h3>
+              <div class="chips"><span class="tag">Wazuh</span><span class="tag">Sysmon</span><span class="tag">Windows</span><span class="tag">Ubuntu</span><span class="tag">VirtualBox</span><span class="tag">MITRE ATT&amp;CK</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CASES -->
+      <section class="sec" id="cases" aria-labelledby="h-cases">
+        <header class="sec-h reveal"><span class="idx">05</span><h2 id="h-cases">Case files</h2><p>Selected practical and academic work, including three SOC projects in progress. Open a case to see scope and technologies.</p></header>
+        <div class="grid2 reveal">
+          <article class="panel case">
+            <div class="panel-h"><span>CASE-001</span><span class="badge badge-green">IN PROGRESS</span></div>
+            <h3>SOC Analyst Home Lab</h3>
+            <p class="type">HANDS-ON LEARNING LAB</p>
+            <p>Building a small defensive monitoring environment with Wazuh, Ubuntu, Windows and Sysmon.</p>
+            <details><summary>Scope &amp; learning goals</summary>
+              <ul class="checks"><li>Log collection from multiple endpoints</li><li>Windows event investigation</li><li>Alert triage</li><li>Mapping activity to MITRE ATT&amp;CK</li></ul>
+            </details>
+            <div class="chips"><span class="tag">Wazuh</span><span class="tag">Sysmon</span><span class="tag">Ubuntu</span><span class="tag">Windows</span></div>
+          </article>
+          <article class="panel case">
+            <div class="panel-h"><span>CASE-002</span><span class="badge badge-cyan">ACADEMIC</span></div>
+            <h3>Network Intrusion Detection</h3>
+            <p class="type">ACADEMIC PROJECT</p>
+            <p>Explored the KDD Cup 1999 dataset for intrusion-detection analysis, including data preparation and machine-learning approaches such as Random Forest.</p>
+            <details><summary>Scope &amp; technologies</summary>
+              <ul class="checks"><li>Dataset preparation and feature handling</li><li>Classification of network traffic as normal or attack</li><li>Random Forest and related ML approaches</li></ul>
+            </details>
+            <div class="chips"><span class="tag">KDD Cup 1999</span><span class="tag">Python</span><span class="tag">Machine learning</span></div>
+          </article>
+          <article class="panel case">
+            <div class="panel-h"><span>CASE-003</span><span class="badge badge-cyan">RESEARCH</span></div>
+            <h3>ML-Based Malware Detection</h3>
+            <p class="type">DISSERTATION RESEARCH</p>
+            <p>Research on machine-learning approaches to malware detection, considering Random Forest, SVM and LSTM models alongside safe and isolated analysis practices.</p>
+            <details><summary>Scope &amp; technologies</summary>
+              <ul class="checks"><li>Comparing classical and deep-learning models</li><li>Safe, isolated analysis practices</li><li>Feature-based classification of samples</li></ul>
+            </details>
+            <div class="chips"><span class="tag">Python</span><span class="tag">Random Forest</span><span class="tag">SVM</span><span class="tag">LSTM</span></div>
+          </article>
+          <article class="panel case">
+            <div class="panel-h"><span>CASE-004</span><span class="badge badge-dim">DEVELOPMENT</span></div>
+            <h3>Doctor Management System</h3>
+            <p class="type">APPLICATION DEVELOPMENT</p>
+            <p>Android application using Firebase services for authentication and data management, including Realtime Database, Firestore and Storage.</p>
+            <details><summary>Scope &amp; technologies</summary>
+              <ul class="checks"><li>User authentication with Firebase</li><li>Data management with Realtime Database and Firestore</li><li>File handling with Firebase Storage</li></ul>
+            </details>
+            <div class="chips"><span class="tag">Android</span><span class="tag">Java / Kotlin</span><span class="tag">Firebase</span></div>
+          </article>
+          <article class="panel case">
+            <div class="panel-h"><span>CASE-005</span><span class="badge badge-green">IN PROGRESS</span></div>
+            <h3>SIEM Log Monitoring &amp; Threat Detection with Splunk</h3>
+            <p class="type">BEGINNER SOC PROJECT</p>
+            <p>Building a small SOC monitoring environment and detecting suspicious activity from Windows security logs ingested into Splunk Enterprise.</p>
+            <details><summary>Scope &amp; learning goals</summary>
+              <ul class="checks"><li>Collect Windows security logs from a VM</li><li>Import the logs into Splunk</li><li>Identify failed login attempts</li><li>Detect suspicious login activity</li><li>Create security dashboards and alerts</li></ul>
+            </details>
+            <div class="chips"><span class="tag">Splunk Enterprise</span><span class="tag">SPL</span><span class="tag">Windows Event Logs</span><span class="tag">VirtualBox</span></div>
+          </article>
+          <article class="panel case">
+            <div class="panel-h"><span>CASE-006</span><span class="badge badge-green">IN PROGRESS</span></div>
+            <h3>Windows Brute-Force Detection &amp; Investigation</h3>
+            <p class="type">BEGINNER SOC PROJECT</p>
+            <p>Simulating failed login activity in a controlled lab, then investigating it the way a SOC analyst would and building a detection rule.</p>
+            <details><summary>Scope &amp; learning goals</summary>
+              <ul class="checks"><li>Generate failed logons in an isolated lab</li><li>Investigate Event ID 4625 (failed logon) and spot repeated failures</li><li>Investigate Event ID 4624 (successful logon) for follow-on access</li><li>Build a detection rule for suspicious login patterns</li></ul>
+            </details>
+            <div class="chips"><span class="tag">Windows 10/11 VM</span><span class="tag">Event Viewer</span><span class="tag">Splunk</span><span class="tag">Sysmon</span></div>
+          </article>
+          <article class="panel case">
+            <div class="panel-h"><span>CASE-007</span><span class="badge badge-green">IN PROGRESS</span></div>
+            <h3>Phishing Email Detection &amp; Investigation</h3>
+            <p class="type">BEGINNER SOC PROJECT</p>
+            <p>Investigating suspicious emails to identify likely phishing attempts and documenting the findings in an incident report.</p>
+            <details><summary>Scope &amp; learning goals</summary>
+              <ul class="checks"><li>Analyse email headers and spot spoofed senders</li><li>Investigate suspicious URLs</li><li>Check file hashes with VirusTotal</li><li>Identify phishing indicators (IOCs)</li><li>Write an incident investigation report</li></ul>
+            </details>
+            <div class="chips"><span class="tag">VirusTotal</span><span class="tag">ANY.RUN</span><span class="tag">MXToolbox</span><span class="tag">Email header analysis</span></div>
+          </article>
+        </div>
+      </section>
+
+      <!-- TIMELINE -->
+      <section class="sec" id="timeline" aria-labelledby="h-timeline">
+        <header class="sec-h reveal"><span class="idx">06</span><h2 id="h-timeline">Timeline</h2><p>From computing foundations to a focus on security.</p></header>
+        <ol class="log reveal">
+          <li><span class="log-k">POSTGRADUATE</span><div><h3>MSc Cyber Security</h3><p class="place">FHM · Germany</p><p>Completed postgraduate study in Cyber Security, developing knowledge across security architecture, network security, digital forensics, risk management and related areas.</p></div></li>
+          <li><span class="log-k">INTERNSHIPS</span><div><h3>Application development &amp; data science</h3><p class="place">Two six-month internships · incl. Spire Infosys (June to November 2023)</p><p>Early professional exposure to application development and data science. Recognised as a <b>Most Active Student</b> during the Spire Infosys internship.</p></div></li>
+          <li><span class="log-k">UNDERGRADUATE</span><div><h3>Bachelor of Computer Applications</h3><p class="place">Veer Narmad South Gujarat University · Surat, India</p><p>Completed a BCA with a CGPA of 7.20. The programme was taught in English.</p></div></li>
+          <li><span class="log-k">NOW</span><div><h3>Defensive security lab practice</h3><p class="place">Self-directed</p><p>Wazuh · Sysmon · Windows event logs · Ubuntu · alert investigation.</p></div></li>
+        </ol>
+        <div class="panel reveal">
+          <div class="panel-h"><span>CERTIFICATIONS</span><span class="badge badge-dim">NONE LISTED YET</span></div>
+          <p class="pad">I'll add professional certifications here, with verification links, once they are completed.</p>
+        </div>
+      </section>
+
+      <!-- SITE SECURITY -->
+      <section class="sec" id="security" aria-labelledby="h-security">
+        <header class="sec-h reveal"><span class="idx">07</span><h2 id="h-security">This site's security posture</h2><p>A security portfolio should practise what it shows. Here is how this site is hardened.</p></header>
+        <div class="grid3 reveal">
+          <article class="panel card"><h3><span class="badge badge-green">ON</span> Strict CSP</h3><p>Content Security Policy blocks inline scripts, third-party code, frames and plugins. Only files from this site can run.</p></article>
+          <article class="panel card"><h3><span class="badge badge-green">ON</span> No third parties</h3><p>No external fonts, analytics, CDNs or trackers. Browsing sends nothing elsewhere. The only outside connection is the contact form, and only when you press send.</p></article>
+          <article class="panel card"><h3><span class="badge badge-green">ON</span> No cookies or storage</h3><p>The site sets no cookies and writes nothing to your browser's storage.</p></article>
+          <article class="panel card"><h3><span class="badge badge-green">ON</span> Safe DOM handling</h3><p>Dynamic content is built with text-only DOM calls, never <code>innerHTML</code>, which removes the usual XSS path.</p></article>
+          <article class="panel card"><h3><span class="badge badge-green">ON</span> Safe external links</h3><p>External links use <code>noopener noreferrer</code>, and the referrer policy sends no referrer.</p></article>
+          <article class="panel card"><h3><span class="badge badge-green">ON</span> Sanitised contact form</h3><p>Input is validated, length-limited and cleaned, with a hidden bot trap. It goes only to the form service or your email app, never stored by this site.</p></article>
+        </div>
+        <p class="fineprint reveal">Server-level headers (HSTS, X-Content-Type-Options, frame-ancestors, Permissions-Policy) are supplied by the hosting configuration. Report a security concern via the details in <a href=".well-known/security.txt">security.txt</a>.</p>
+      </section>
+
+      <!-- CONTACT -->
+      <section class="sec" id="contact" aria-labelledby="h-contact">
+        <header class="sec-h reveal"><span class="idx">08</span><h2 id="h-contact">Contact</h2><p>Interested in entry-level cybersecurity, SOC analyst or security operations opportunities? I'd be glad to connect.</p></header>
+        <div class="two reveal">
+          <div class="panel card">
+            <h3>Get in touch</h3>
+            <ul class="contact-list">
+              <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/sanket-tarsariya-049530320/" target="_blank" rel="noopener noreferrer">sanket-tarsariya ↗</a></li>
+              <li id="emailRow" hidden><span>Email</span><a id="emailLink" href="#">-</a> <button class="mini-btn" id="copyEmail" type="button">Copy</button></li>
+              <li id="githubRow" hidden><span>GitHub</span><a id="githubLink" href="#" target="_blank" rel="noopener noreferrer">-</a></li>
+            </ul>
+            <p class="fineprint" id="contactNote">Reach me on LinkedIn for the quickest reply.</p>
+          </div>
+          <form class="panel form" id="contactForm" novalidate autocomplete="on">
+            <div class="panel-h"><span>OPEN A TICKET</span><span class="muted" id="formMode">OPENS YOUR EMAIL APP</span></div>
+            <div class="form-body">
+              <div class="hp" aria-hidden="true"><label for="website">Leave this empty</label><input id="website" name="website" type="text" tabindex="-1" autocomplete="off" /></div>
+              <label for="name">Your name</label>
+              <input id="name" name="name" type="text" maxlength="80" autocomplete="name" required placeholder="How should I address you?" />
+              <label for="email">Your email</label>
+              <input id="email" name="email" type="email" maxlength="120" autocomplete="email" required placeholder="name@company.com" />
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" maxlength="1500" required placeholder="Tell me a little about the opportunity..."></textarea>
+              <div class="form-foot">
+                <button class="btn btn-primary" type="submit" id="formSubmit">Prepare email <span aria-hidden="true">↗</span></button>
+                <p class="fineprint" id="formHint" role="status">Your message goes only to me. This site stores nothing.</p>
+              </div>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <footer class="foot">
+        <span>© <span id="year">2026</span> Sanket Tarsariya</span>
+        <span class="muted">Built with plain HTML, CSS and JS · no trackers</span>
+        <a href="#overview">Back to top ↑</a>
+      </footer>
+    </main>
+  </div>
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
